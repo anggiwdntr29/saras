@@ -1,28 +1,22 @@
-export const EXPERIENCE_LABEL = 'Experience'
-
-export const EXPERIENCE_HEADLINE = 'Where I have worked'
-
-export const EXPERIENCE_INTRO =
-  'My professional experience spans several industries, including real estate, hospitality, food and beverage, manufacturing, utilities, and construction-related business administration.'
-
 export type Experience = {
   company: string
   entity?: string
   position: string
   period: string
   industry: string
+  type: 'Employment' | 'Internship'
   summary: string
   responsibilities: string[]
-  projects: string[]
 }
 
 export const EXPERIENCES: Experience[] = [
   {
     company: 'Nirvana Bali',
     entity: 'PT. Global Development Group',
-    position: 'Procurement Admin — Real Estate & Purchasing Support',
-    period: 'Oct 2026 — Present',
+    position: 'Procurement Admin, Real Estate & Purchasing Support',
+    period: 'Oct 2026 - Present',
     industry: 'Real Estate',
+    type: 'Employment',
     summary:
       'Supported procurement administration and purchasing activities for real estate development and operational requirements.',
     responsibilities: [
@@ -37,18 +31,14 @@ export const EXPERIENCES: Experience[] = [
       'Organized invoices, delivery notes, and proof of payment.',
       'Coordinated documentation with finance, warehouse, receiving, and other relevant departments.',
     ],
-    projects: [
-      'Procurement & Supplier Sourcing',
-      'Real Estate Project Purchasing Support',
-      'Procurement Documentation & Financial Administration',
-    ],
   },
   {
     company: 'Palma Islands Indonesia',
     entity: 'PT. Next Stepping Stone',
     position: 'Administrative Assistant',
-    period: 'Apr 2026 — Aug 2026',
+    period: 'Apr 2026 - Aug 2026',
     industry: 'Hospitality',
+    type: 'Employment',
     summary:
       'Supported villa and office administration, guest communication, purchasing activities, inventory monitoring, and daily operational coordination.',
     responsibilities: [
@@ -64,17 +54,13 @@ export const EXPERIENCES: Experience[] = [
       'Monitored inventory levels and updated stock records.',
       'Maintained purchasing documentation, invoices, and supporting records.',
     ],
-    projects: [
-      'Villa Operations & Administrative Management',
-      'Purchasing & Inventory Management',
-      'Villa Database & Expense Monitoring',
-    ],
   },
   {
     company: 'PT Bali Hai Brewery Indonesia',
-    position: 'Administrative Staff — EBI Bali',
-    period: 'Jan 2025 — Apr 2026',
+    position: 'Administrative Staff, EBI Bali',
+    period: 'Jan 2025 - Apr 2026',
     industry: 'Manufacturing',
+    type: 'Employment',
     summary:
       'Supported warehouse administration, receiving transactions, inventory reconciliation, and operational reporting using the Orlansoft system.',
     responsibilities: [
@@ -90,17 +76,13 @@ export const EXPERIENCES: Experience[] = [
       'Managed shipment documentation and stock location transfers using Orlansoft.',
       'Maintained accurate operational data and transaction records.',
     ],
-    projects: [
-      'Receiving & Packaging Administration',
-      'Inventory Control & Stock Reconciliation',
-      'Inventory Reporting & System Administration',
-    ],
   },
   {
     company: 'Etu Coffee Bali',
     position: 'Administrative Assistant to Director',
-    period: 'Apr 2023 — Jan 2025',
+    period: 'Apr 2023 - Jan 2025',
     industry: 'Food & Beverage',
+    type: 'Employment',
     summary:
       'Provided administrative and operational support across business partnerships, customer coordination, café operations, recruitment, and purchasing activities.',
     responsibilities: [
@@ -120,18 +102,13 @@ export const EXPERIENCES: Experience[] = [
       'Maintained cash flow and expense records using spreadsheets.',
       'Managed employee attendance records and other operational data.',
     ],
-    projects: [
-      'Business Partnerships & Client Coordination',
-      'Café Operations & Sales Administration',
-      'Recruitment & Employee Coordination',
-      'Purchasing & Financial Administration',
-    ],
   },
   {
     company: 'PT PLN (Persero) UP3 Bali Selatan',
     position: 'Junior Technician Intern',
-    period: 'Aug 2022 — Jan 2023',
+    period: 'Aug 2022 - Jan 2023',
     industry: 'Utilities',
+    type: 'Internship',
     summary:
       'Participated in electrical distribution maintenance activities, customer complaint data administration, and electrical infrastructure support.',
     responsibilities: [
@@ -146,18 +123,14 @@ export const EXPERIENCES: Experience[] = [
       'Participated in activities related to Uninterruptible Power Supply (UPS) installation.',
       'Supported Public Electric Vehicle Charging Station (SPKLU) installation activities.',
     ],
-    projects: [
-      'Electrical Distribution Maintenance Support',
-      'Customer Complaint Data Administration',
-      'G20 Electrical Infrastructure Support — Nusa Dua, Bali',
-    ],
   },
   {
     company: 'PT Adi Luhung Abadi',
     entity: 'ADILA Group Contractor',
     position: 'Marketing Administrator',
-    period: 'Apr 2021 — Jul 2022',
+    period: 'Apr 2021 - Jul 2022',
     industry: 'Construction',
+    type: 'Employment',
     summary:
       'Provided administrative support for marketing and business development activities, particularly in tender preparation and business opportunity documentation.',
     responsibilities: [
@@ -167,6 +140,5 @@ export const EXPERIENCES: Experience[] = [
       'Coordinated with third-party partners regarding equipment support and business cooperation opportunities.',
       'Maintained communication and documentation with external parties.',
     ],
-    projects: ['Tender & Business Development Administration'],
   },
 ]

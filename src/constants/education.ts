@@ -1,7 +1,3 @@
-export const EDUCATION_LABEL = 'Education'
-
-export const EDUCATION_HEADLINE = 'Where I learned'
-
 export const EDUCATION = {
   institution: 'Bali State Polytechnic',
   qualification: 'Diploma (D3) in Electrical Engineering',
@@ -11,10 +7,7 @@ export const EDUCATION = {
   gpaMax: 4,
   background:
     'My academic background in Electrical Engineering provided a foundation in technical understanding, structured problem-solving, and working with technical information. This background complements my professional experience in administration, operations, and project support.',
-  pillars: ['Technical Understanding', 'Structured Problem-Solving', 'Technical Information'],
 }
-
-export const COURSES_TITLE = 'Courses & Certifications'
 
 export type Course = {
   title: string
